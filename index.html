@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrankenSpec ⚡ Turn Chaos Into Structure</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>⚡ FrankenSpec</h1>
+        <p class="tagline">Transform messy notes into a structured spec</p>
+    </header>
+
+    <main class="container">
+        <div class="panel left-panel">
+            <h2>Rough Notes</h2>
+            <textarea id="rough-notes" placeholder="Paste your chaotic project ideas here..."></textarea>
+            <div class="button-group">
+                <button id="load-sample" class="btn btn-secondary">Load Sample Idea</button>
+                <button id="generate-spec" class="btn btn-primary">⚡ Generate Spec</button>
+            </div>
+            <div id="error-message" class="error hidden"></div>
+        </div>
+
+        <div class="panel right-panel">
+            <h2>Generated Spec</h2>
+            <div id="output-area" class="output hidden">
+                <section class="spec-section">
+                    <h3>Project Summary</h3>
+                    <div id="summary" class="spec-content"></div>
+                </section>
+
+                <section class="spec-section">
+                    <h3>Core Scope</h3>
+                    <ul id="core-scope" class="spec-list"></ul>
+                </section>
+
+                <section class="spec-section">
+                    <h3>Edge Cases</h3>
+                    <ul id="edge-cases" class="spec-list"></ul>
+                </section>
+
+                <section class="spec-section">
+                    <h3>Actionable Checklist</h3>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar">
+                            <div id="progress-fill" class="progress-fill"></div>
+                        </div>
+                        <span id="progress-text" class="progress-text">0% complete</span>
+                    </div>
+                    <ul id="checklist" class="checklist"></ul>
+                </section>
+
+                <div class="button-group">
+                    <button id="copy-markdown" class="btn btn-secondary">Copy Markdown</button>
+                    <button id="download-md" class="btn btn-secondary">Download .md</button>
+                </div>
+            </div>
+            <div id="placeholder" class="placeholder">
+                <p>Your structured spec will appear here after you generate it ⚡</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Kiroween 2026 — Frankenstein Category</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
